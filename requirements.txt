@@ -1,0 +1,24 @@
+# Projeto Virgílio - Dependências
+
+# PDF Processing
+pdfplumber>=0.10.0
+PyPDF2>=3.0.0
+
+# Data Processing
+pandas>=2.0.0
+openpyxl>=3.1.0  # Excel com suporte a comentários
+
+# GUI
+streamlit>=1.30.0
+
+# Database
+sqlalchemy>=2.0.0
+
+# Utilities
+python-dateutil>=2.8.0
+tqdm>=4.65.0  # Progress bars
+requests>=2.31.0  # HTTP requests para pesquisa de fornecedores
+
+# OCR (caso necessário para PDFs escaneados)
+# pytesseract>=0.3.10
+# pdf2image>=1.16.0
